@@ -153,6 +153,13 @@ Returns: `Promise<Message[]>`
 
 [[Message]]
 
+Fetches the account's messages.
+
 #### Arguments
 1. *No arguments*
 2. `from: number, to: number`
+
+### getMessageCount
+Returns: `Promise<number>`
+
+Fetches the number of the account's unread messages. 
