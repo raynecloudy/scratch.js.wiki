@@ -1,1 +1,1 @@
-Welcome to the scratch.js wiki!
+Welcome to the Scratch.js wiki! See [[Quick Start]] to get started using this package.
