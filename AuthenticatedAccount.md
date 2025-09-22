@@ -2,11 +2,6 @@ The `AuthenicatedAccount` interface extends the [[Account]] interface. It contai
 
 ## Attributes
 
-### aboutMe
-Type: `string`
-
-The content of the "About Me" section on the account's associated profile.
-
 ### banned
 Type: `boolean`
 
@@ -27,11 +22,6 @@ Type: `boolean`
 
 `true` if the Scratch website should display a banner telling you to confirm your email.
 
-### country
-Type: `string`
-
-The country the owner of the account states they live in. This is not restricted to the country list used by Scratch today, because they used to allow any string to be entered as their country.
-
 ### email
 Type: `string`
 
@@ -51,20 +41,10 @@ The gender of the owner of the account. This can be any string, but the most com
 - `non-binary`
 - `(Prefer not to say)`
 
-### id
-Type: `number`
-
-The ID of the account.
-
 ### invited
 Type: `boolean`
 
 `true` if the owner of the account was invited.
-
-### joined
-Type: `string`
-
-The timestamp, in string form, of when the account was created. Example: `2007-03-05T00:00:00.000Z`
 
 ### mustResetPassword
 Type: `boolean`
@@ -90,11 +70,6 @@ Type: `boolean`
 Type: `boolean`
 
 `true` if the account is labelled as a Scratcher.
-
-### scratchTeam
-Type: `boolean`
-
-`true` if the account is labelled as a Scratch Team member.
 
 ### shouldUseVpn
 Type: `boolean`
@@ -131,20 +106,10 @@ Type: `boolean`
 
 `true` if the "Unsupported browser" banner should be shown.
 
-### whatImWorkingOn
-Type: `string`
-
-The content of the "What I'm Working On" section on the account's associated profile.
-
 ### withParentEmail
 Type: `boolean`
 
 `true` if the account is associated with a parent's email.
-
-### username
-Type: `string`
-
-The username of the account.
 
 ## Methods
 
@@ -158,8 +123,3 @@ Fetches the account's messages.
 #### Arguments
 1. *No arguments*
 2. `from: number, to: number`
-
-### getMessageCount
-Returns: `Promise<number>`
-
-Fetches the number of the account's unread messages. 
